@@ -1,4 +1,5 @@
 export default function PortfolioWebsite() {
+  const profileImage = '/profile.jpg';
   const skills = [
     'Customer Support',
     'Team Leadership',
@@ -72,14 +73,22 @@ export default function PortfolioWebsite() {
           </div>
 
           <div className="flex justify-center">
-            <div className="bg-white/10 backdrop-blur-lg rounded-3xl p-8 shadow-2xl w-full max-w-md">
-              <h2 className="text-2xl font-semibold mb-4">Professional Summary</h2>
-              <p className="text-blue-100 leading-relaxed">
-                Dedicated customer support and operations professional with
-                years of experience in leadership, coaching, customer
-                satisfaction, and administrative support. Skilled in managing
-                teams, solving problems, and delivering exceptional service.
-              </p>
+            <div className="relative group">
+              <img
+                src={profileImage}
+                alt="Efren Capangpangan"
+                className="w-full max-w-lg rounded-3xl shadow-2xl border-4 border-white/20 object-cover"
+              />
+
+              <div className="absolute bottom-6 left-6 bg-black/50 backdrop-blur-md rounded-2xl px-5 py-4 text-white max-w-sm">
+                <h2 className="text-2xl font-semibold mb-2">
+                  Professional Virtual Assistant
+                </h2>
+                <p className="text-sm text-gray-200 leading-relaxed">
+                  Experienced in customer support, team leadership,
+                  operations management, and administrative assistance.
+                </p>
+              </div>
             </div>
           </div>
         </div>
@@ -160,7 +169,7 @@ export default function PortfolioWebsite() {
           <div className="grid md:grid-cols-3 gap-6 text-left">
             <div className="bg-white/10 rounded-2xl p-6 backdrop-blur-md">
               <h3 className="font-semibold text-xl mb-2">Email</h3>
-              <p className="text-blue-100">your@email.com</p>
+              <p className="text-blue-100">yourprofessionalemail@gmail.com</p>
             </div>
 
             <div className="bg-white/10 rounded-2xl p-6 backdrop-blur-md">
